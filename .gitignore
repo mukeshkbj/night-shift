@@ -1,0 +1,6 @@
+node_modules/
+coverage/
+state/
+.env
+.home/
+.DS_Store

@@ -1,0 +1,13 @@
+{
+  "name": "night-shift",
+  "version": "0.1.0",
+  "description": "Flaky test investigator: reproduce failures, classify them, retest, and report the evidence.",
+  "private": true,
+  "type": "module",
+  "license": "MIT",
+  "engines": { "node": ">=22.18.0" },
+  "scripts": {
+    "test": "mkdir -p coverage && node --test --experimental-test-coverage --test-coverage-include=\"src/**\" --test-reporter=spec --test-reporter-destination=stdout --test-reporter=lcov --test-reporter-destination=coverage/lcov.info \"test/**/*.test.js\"",
+    "test:target": "node --test \"target/test/*.test.js\""
+  }
+}

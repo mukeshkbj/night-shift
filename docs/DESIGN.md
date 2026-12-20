@@ -107,7 +107,7 @@ All set in `.env` and checked by the runner. When any cap trips, the runner fini
 | Omega `spendBudget` | set in USD, fail-closed (a blocked call never fires) |
 | Tirion headless | `--max-model-requests 15 --timeout 600 --prompt-permission-mode fail-on-ask` |
 
-Default model backend: local Ollama (`ollama:qwen2.5:7b-instruct`, already installed). Cost: zero. A hosted model needs the user's OK and a USD `spendBudget`.
+Default model backend: local Ollama (`ollama:qwen3.5:9b`, installed 2026-12-20). Cost: zero. A hosted model needs the user's OK and a USD `spendBudget`.
 
 An OS-level kill sits outside the runner: `perl -e 'alarm shift; exec @ARGV' 30600 node src/run.js ...` ends the process at 8.5 hours even if the runner hangs.
 

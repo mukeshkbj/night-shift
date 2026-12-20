@@ -1,6 +1,6 @@
 # Progress
 
-Updated: Sun 20 Dec 2026, 09:05 UTC. Deadline: Wed 23 Dec 2026, 18:29 UTC. Target submit: Wed 23 Dec 15:00 UTC.
+Updated: Sun 20 Dec 2026, 09:45 UTC. Deadline: Wed 23 Dec 2026, 18:29 UTC. Target submit: Wed 23 Dec 15:00 UTC.
 
 ## Done (local prep, no accounts, no pushes, no model spend)
 
@@ -24,11 +24,15 @@ Updated: Sun 20 Dec 2026, 09:05 UTC. Deadline: Wed 23 Dec 2026, 18:29 UTC. Targe
   - `store-a` and `store-b`: exactly one fails in every parallel run (12/12 and 40/40 across two checks); none fail serial (0/12).
 - `npm test` script verified in a scratch copy: writes `coverage/lcov.info`.
 - Omega npm package `@future-agi/omega-core@1.8.1` (Apache-2.0, Node >=22.18) exports `AgentWorkflowRunner`, `FileWorkflowRunStore`, `defineWorkflow`, `toolStep`, `agentStep`, `createOmega`, `runAgent`, `maxTurns`, `spendBudget`.
-- Local Ollama has `qwen2.5:7b-instruct`, `qwen2.5:1.5b-instruct`, `qwen3.5:2b`. Mac is Apple silicon (Tirion supported).
+- Mac is Apple silicon (Tirion supported). Ollama 0.40.19 has `qwen3.5:9b` (tools and reasoning, 262k context, about 32 tokens/s, tool call verified). It is the default `OMEGA_MODEL`: `ollama:qwen3.5:9b`.
+- Reported by the user's session at 09:40 UTC (not checked by me):
+  - WeMakeDevs: signed in, Night Shift shows REGISTERED (solo, no team).
+  - Tirion 0.5.0.983 installed with Tirion Desktop. `tirion doctor` is all ok. All roles use model profile `local-qwen` (Ollama `qwen3.5:9b`). Session trace uploads are off. Basic usage telemetry is still on.
+  - Headless test `tirion --prompt ... --max-model-requests 2 --timeout 240` worked at $0.00.
 
 ## Remaining
 
-Needs the user (see hand-off list): WeMakeDevs registration, Tirion install and model choice, public GitHub repo, SonarQube Cloud import and token, model-spend decision, social posts, submission.
+Needs the user: public GitHub repo, SonarQube Cloud sign-up, import and `SONAR_TOKEN` secret, star Omega, license OK, recording setup, social posts, feedback form, submission. Done by the user: WeMakeDevs registration, Tirion install and model choice (local Ollama).
 
 Then:
 1. Tirion builds P0 (reproducer, classifier, reporter, checkpoints, dedupe, logs, caps) with tests at 80% or more coverage.

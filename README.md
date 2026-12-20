@@ -43,7 +43,7 @@ Full design: [docs/DESIGN.md](docs/DESIGN.md).
 
 ## Run it
 
-Requirements: Node.js 22.18 or later, [Ollama](https://ollama.com) with `qwen2.5:7b-instruct`.
+Requirements: Node.js 22.18 or later, [Ollama](https://ollama.com) with `qwen3.5:9b`.
 
 ```
 npm install
